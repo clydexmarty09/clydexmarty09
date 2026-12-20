@@ -1,5 +1,5 @@
 
-# Hi, I'm Clyde Marty
+# Hi, I'm Clyde!
 
 Mathematics–Computer Science graduate from UC San Diego with interests in data analytics and full-stack software development.
 
