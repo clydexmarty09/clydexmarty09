@@ -3,6 +3,9 @@
 
 Mathematics–Computer Science graduate from UC San Diego with interests in data analytics and full-stack software development.
 
+- Based in Metro Manila, Philippines
+- Open to entry-level opportunities in data analytics and software development
+
 ## Technical Skills
 
 - **Data Analytics:** SQL, Excel, Tableau
@@ -22,7 +25,3 @@ Full-stack application for managing job applications, tracking recruitment progr
 
 ### [Olist E-Commerce Analysis](https://github.com/clydexmarty09/olis_dataset_analysis)
 Analyzed over 99,000 e-commerce orders using SQL and developed interactive Tableau dashboards to visualize sales and delivery performance.
-
-
-- Based in Metro Manila, Philippines
-- Open to entry-level opportunities in data analytics and software development
